@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1280" height="330" viewBox="0 0 1280 330">
+    <title>GITHUB STATS</title>
+    <style>
+      text { font-family: 'JetBrains Mono', 'Courier New', monospace; }
+      .pixel { opacity:0; animation: build 12s ease-in-out infinite; }
+      @keyframes build {
+        0% {opacity:0; transform:scale(.4)}
+        4% {opacity:1; transform:scale(1)}
+        72% {opacity:1; transform:scale(1)}
+        84% {opacity:0; transform:scale(.6)}
+        100% {opacity:0}
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pixel { animation:none; opacity:1; }
+      }
+    </style>
+    <rect width="1280" height="330" rx="18"
+      fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+    <text x="35" y="55" fill="#FBF3EC" font-size="30"
+      font-weight="bold">GITHUB STATS</text>
+    <text x="35" y="85" fill="#A98F8B" font-size="16">
+      Live GitHub data will appear after workflow runs</text>
+    
+      <rect x="35" y="102" width="370" height="65"
+        rx="10" fill="#2E1A1C" opacity=".5"/>
+      <text x="53" y="130" fill="#FBF3EC"
+    font-size="25">Pending</text>
+      <text x="53" y="153" fill="#A98F8B"
+        font-size="13">COMMITS</text>
+    
+      <rect x="445" y="102" width="370" height="65"
+        rx="10" fill="#2E1A1C" opacity=".5"/>
+      <text x="463" y="130" fill="#FBF3EC"
+    font-size="25">Pending</text>
+      <text x="463" y="153" fill="#A98F8B"
+        font-size="13">PULL REQUESTS</text>
+    
+      <rect x="855" y="102" width="370" height="65"
+        rx="10" fill="#2E1A1C" opacity=".5"/>
+      <text x="873" y="130" fill="#FBF3EC"
+    font-size="25">Pending</text>
+      <text x="873" y="153" fill="#A98F8B"
+        font-size="13">ISSUES</text>
+    
+      <rect x="35" y="187" width="370" height="65"
+        rx="10" fill="#2E1A1C" opacity=".5"/>
+      <text x="53" y="215" fill="#FBF3EC"
+    font-size="25">Pending</text>
+      <text x="53" y="238" fill="#A98F8B"
+        font-size="13">REPOSITORIES</text>
+    
+      <rect x="445" y="187" width="370" height="65"
+        rx="10" fill="#2E1A1C" opacity=".5"/>
+      <text x="463" y="215" fill="#FBF3EC"
+    font-size="25">Pending</text>
+      <text x="463" y="238" fill="#A98F8B"
+        font-size="13">STARS</text>
+    
+      <rect x="855" y="187" width="370" height="65"
+        rx="10" fill="#2E1A1C" opacity=".5"/>
+      <text x="873" y="215" fill="#FBF3EC"
+    font-size="25">Pending</text>
+      <text x="873" y="238" fill="#A98F8B"
+        font-size="13">FOLLOWERS</text>
+    
+  </svg>

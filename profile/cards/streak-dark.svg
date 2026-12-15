@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1280" height="250" viewBox="0 0 1280 250">
+    <title>CONTRIBUTION STREAK</title>
+    <style>
+      text { font-family: 'JetBrains Mono', 'Courier New', monospace; }
+      .pixel { opacity:0; animation: build 12s ease-in-out infinite; }
+      @keyframes build {
+        0% {opacity:0; transform:scale(.4)}
+        4% {opacity:1; transform:scale(1)}
+        72% {opacity:1; transform:scale(1)}
+        84% {opacity:0; transform:scale(.6)}
+        100% {opacity:0}
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pixel { animation:none; opacity:1; }
+      }
+    </style>
+    <rect width="1280" height="250" rx="18"
+      fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+    <text x="35" y="55" fill="#FBF3EC" font-size="30"
+      font-weight="bold">CONTRIBUTION STREAK</text>
+    <text x="35" y="85" fill="#A98F8B" font-size="16">
+      Based on your available contribution calendar</text>
+    
+    <rect x="35" y="125" width="550" height="90"
+      rx="12" fill="#2E1A1C" opacity=".5"/>
+    <text x="65" y="165" fill="#FBF3EC" font-size="31"
+      font-weight="bold">—</text>
+    <text x="65" y="190" fill="#A98F8B" font-size="15">
+      CURRENT STREAK (DAYS)</text>
+
+    <rect x="650" y="125" width="550" height="90"
+      rx="12" fill="#2E1A1C" opacity=".5"/>
+    <text x="680" y="165" fill="#FBF3EC" font-size="31"
+      font-weight="bold">—</text>
+    <text x="680" y="190" fill="#A98F8B" font-size="15">
+      LONGEST STREAK (DAYS)</text>
+  
+  </svg>

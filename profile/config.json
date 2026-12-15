@@ -1,0 +1,25 @@
+{
+  "name": "Hasnain Siddiqui",
+  "username": "HasnainSiddiqui11",
+  "role": "Full Stack Developer & WordPress Developer",
+  "location": "Pakistan",
+  "bio": "Building modern websites, web applications and digital solutions.",
+  "avatar": "profile/avatar.jpg",
+  "technologies": [
+    "JavaScript",
+    "React",
+    "Next.js",
+    "PHP",
+    "Python",
+    "WordPress",
+    "HTML",
+    "CSS"
+  ],
+  "links": {
+    "github": "https://github.com/HasnainSiddiqui11",
+    "linkedin": "",
+    "instagram": "",
+    "email": ""
+  },
+  "projects": []
+}

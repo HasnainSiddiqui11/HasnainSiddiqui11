@@ -1,0 +1,27 @@
+{
+  "name": "hasnainsiddiqui11",
+  "version": "1.0.0",
+  "description": "<!--\r **HasnainSiddiqui11/HasnainSiddiqui11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "render": "node profile/render.mjs",
+    "fetch": "node profile/fetch.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HasnainSiddiqui11/HasnainSiddiqui11.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/HasnainSiddiqui11/HasnainSiddiqui11/issues"
+  },
+  "homepage": "https://github.com/HasnainSiddiqui11/HasnainSiddiqui11#readme",
+  "dependencies": {
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.41.0",
+    "subset-font": "^2.10.0"
+  }
+}
