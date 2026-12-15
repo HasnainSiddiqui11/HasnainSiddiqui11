@@ -20,47 +20,47 @@
     <text x="35" y="55" fill="#1E0B0C" font-size="30"
       font-weight="bold">GITHUB STATS</text>
     <text x="35" y="85" fill="#7A5E5A" font-size="16">
-      Live GitHub data will appear after workflow runs</text>
+      Public GitHub activity · Current year contributions</text>
     
       <rect x="35" y="102" width="370" height="65"
         rx="10" fill="#EAD3CC" opacity=".5"/>
       <text x="53" y="130" fill="#1E0B0C"
-    font-size="25">Pending</text>
+    font-size="25">13</text>
       <text x="53" y="153" fill="#7A5E5A"
         font-size="13">COMMITS</text>
     
       <rect x="445" y="102" width="370" height="65"
         rx="10" fill="#EAD3CC" opacity=".5"/>
       <text x="463" y="130" fill="#1E0B0C"
-    font-size="25">Pending</text>
+    font-size="25">0</text>
       <text x="463" y="153" fill="#7A5E5A"
         font-size="13">PULL REQUESTS</text>
     
       <rect x="855" y="102" width="370" height="65"
         rx="10" fill="#EAD3CC" opacity=".5"/>
       <text x="873" y="130" fill="#1E0B0C"
-    font-size="25">Pending</text>
+    font-size="25">0</text>
       <text x="873" y="153" fill="#7A5E5A"
         font-size="13">ISSUES</text>
     
       <rect x="35" y="187" width="370" height="65"
         rx="10" fill="#EAD3CC" opacity=".5"/>
       <text x="53" y="215" fill="#1E0B0C"
-    font-size="25">Pending</text>
+    font-size="25">18</text>
       <text x="53" y="238" fill="#7A5E5A"
         font-size="13">REPOSITORIES</text>
     
       <rect x="445" y="187" width="370" height="65"
         rx="10" fill="#EAD3CC" opacity=".5"/>
       <text x="463" y="215" fill="#1E0B0C"
-    font-size="25">Pending</text>
+    font-size="25">0</text>
       <text x="463" y="238" fill="#7A5E5A"
         font-size="13">STARS</text>
     
       <rect x="855" y="187" width="370" height="65"
         rx="10" fill="#EAD3CC" opacity=".5"/>
       <text x="873" y="215" fill="#1E0B0C"
-    font-size="25">Pending</text>
+    font-size="25">1</text>
       <text x="873" y="238" fill="#7A5E5A"
         font-size="13">FOLLOWERS</text>
     

@@ -21,6 +21,41 @@
       font-weight="bold">FEATURED PROJECTS</text>
     <text x="35" y="85" fill="#7A5E5A" font-size="16">
       Recently updated public repositories</text>
-    <text x="35" y="145" fill="#1E0B0C"
-    font-size="19">Projects will appear after live GitHub data is fetched.</text>
+    
+      <a href="https://github.com/HasnainSiddiqui11/HasnainSiddiqui11">
+        <rect x="35" y="102" width="550" height="68"
+          rx="10" fill="#EAD3CC" opacity=".55"/>
+        <text x="51" y="130" fill="#1E0B0C"
+          font-size="19" font-weight="bold">HasnainSiddiqui11</text>
+        <text x="51" y="153" fill="#7A5E5A"
+          font-size="13">JavaScript · ★ 0</text>
+      </a>
+    
+      <a href="https://github.com/HasnainSiddiqui11/GymWebsite">
+        <rect x="635" y="102" width="550" height="68"
+          rx="10" fill="#EAD3CC" opacity=".55"/>
+        <text x="651" y="130" fill="#1E0B0C"
+          font-size="19" font-weight="bold">GymWebsite</text>
+        <text x="651" y="153" fill="#7A5E5A"
+          font-size="13">JavaScript · ★ 0</text>
+      </a>
+    
+      <a href="https://github.com/HasnainSiddiqui11/BankFinder-Project-Python">
+        <rect x="35" y="187" width="550" height="68"
+          rx="10" fill="#EAD3CC" opacity=".55"/>
+        <text x="51" y="215" fill="#1E0B0C"
+          font-size="19" font-weight="bold">BankFinder-Project-Python</text>
+        <text x="51" y="238" fill="#7A5E5A"
+          font-size="13">Python · ★ 0</text>
+      </a>
+    
+      <a href="https://github.com/HasnainSiddiqui11/Food-Recomedation-Python">
+        <rect x="635" y="187" width="550" height="68"
+          rx="10" fill="#EAD3CC" opacity=".55"/>
+        <text x="651" y="215" fill="#1E0B0C"
+          font-size="19" font-weight="bold">Food-Recomedation-Python</text>
+        <text x="651" y="238" fill="#7A5E5A"
+          font-size="13">HTML · ★ 0</text>
+      </a>
+    
   </svg>
