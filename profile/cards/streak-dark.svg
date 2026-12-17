@@ -25,7 +25,7 @@
     <rect x="35" y="125" width="550" height="90"
       rx="12" fill="#2E1A1C" opacity=".5"/>
     <text x="65" y="165" fill="#FBF3EC" font-size="31"
-      font-weight="bold">1</text>
+      font-weight="bold">0</text>
     <text x="65" y="190" fill="#A98F8B" font-size="15">
       CURRENT STREAK (DAYS)</text>
 
