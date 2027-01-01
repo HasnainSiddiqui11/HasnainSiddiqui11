@@ -25,7 +25,7 @@
       <rect x="35" y="102" width="370" height="65"
         rx="10" fill="#2E1A1C" opacity=".5"/>
       <text x="53" y="130" fill="#FBF3EC"
-    font-size="25">13</text>
+    font-size="25">0</text>
       <text x="53" y="153" fill="#A98F8B"
         font-size="13">COMMITS</text>
     
